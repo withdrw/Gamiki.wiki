@@ -39,7 +39,7 @@
 *	As a logged in user, I want to be able to delete my posts by clicking the Delete button associated with the post. 
 *	When I’m on the /manage-posts page, I should see a list of my posts and I can click on the “Delete” button to delete the posts I have posted so that I can remove it from the platform if necessary.
 
-*	# Comments
+	# Comments
 *	## Create Comments
 *	As a logged in user, I want to be able to post new comments
 *	When I’m on the /post/:id page I should be able to click on “Comment” button so that I can share my comments related to the post.

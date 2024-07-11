@@ -15,3 +15,19 @@
 *	# Logout:
 *	As a logged-in user, I want to log out using an accessible button in the navigation bar. 
 *	While on any page, I should be able to click on a log-out button to securely log out of my account and be redirected appropriately so that I can keep my information secure and log out when necessary. 
+*	# Posts
+*	## Create Post:
+*	As a logged in user, I want to be able to post info about a game. 
+*	When I am on the /new-post page: I can write and submit a new post so that I can share my thoughts and new ideas with other gamers. 
+
+*	## Viewing Post:
+*	As a logged in or logged out user, I want to be able to view the posts created by the users.
+*	 When I’m on the /post page, I expect to see the description the 5 most recent posts made. 
+*	As a logged in or logged out user, I want to be able see a specific post under a category and its associated comments. 
+*	When I’m on the /post/:id page, I can view the contents of the post as well as the associated comments so that I can read and interact with the thoughts of other gamers and add my own comments. 
+*	## Updating Post:
+*	As a logged in user, I want to be able to edit my posts by clicking an edit button associated with the post. 
+*	When I’m on the /manage-posts page, I should see a list of my posts and I can click the “Edit” button to make changes to the posts I have posted so that I can fix my errors. 
+*	## Deleting Post:
+*	As a logged in user, I want to be able to delete my posts by clicking the Delete button associated with the post. 
+*	When I’m on the /manage-posts page, I should see a list of my posts and I can click on the “Delete” button to delete the posts I have posted so that I can remove it from the platform if necessary. 

@@ -12,6 +12,6 @@
 *	As a registered and unauthorized user, I want an easy-to-find Demo User button on both the /login and /signup page.
 *	When I am on either the /signup or /login pages: 
 *	I can click on the Demo User button to log me in and allow me access as a normal user so that I can explore the site’s functionality without registering or logging in manually.
-*	# Login:
+*	# Logout:
 *	As a logged-in user, I want to log out using an accessible button in the navigation bar. 
 *	While on any page, I should be able to click on a log-out button to securely log out of my account and be redirected appropriately so that I can keep my information secure and log out when necessary. 

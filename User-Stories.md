@@ -1,6 +1,7 @@
-* Users
-* 	Sign Up: 
+* #Users 
+* 	#Sign Up: 
 * 	As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
+*	When I am on the /signup page, I would like to enter my email, username, and password on a clearly laid out form. 
 * 	Upon successful completion, I expect the website to log me in automatically and route me to the main page so that I can seamlessly access the site’s functionality.
 *	If I enter invalid data, I want the website to inform me of the errors. I want it to retain valid entries (except my password) for corrections so that I can retry without re-entering all information.
 *	Login:

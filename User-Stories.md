@@ -28,7 +28,6 @@
 *	## Viewing Post:
 *	As a logged in or logged out user, I want to be able to view the posts created by the users.
 *	 When I’m on the /post page, I expect to see the description the 5 most recent posts made. 
-*	As a logged in or logged out user, I want to be able see a specific post under a category and its associated comments. 
 *	When I’m on the /post/:id page, I can view the contents of the post as well as the associated comments so that I can read and interact with the thoughts of other gamers and add my own comments. 
 
 *	## Updating Post:

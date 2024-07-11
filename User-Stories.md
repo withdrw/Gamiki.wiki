@@ -1,4 +1,4 @@
-* # Users 
+ # Users 
 * 	## Sign Up: 
 * 	As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
 *	When I am on the /signup page, I would like to enter my email, username, and password on a clearly laid out form. 
@@ -20,7 +20,7 @@
 *	As a logged-in user, I want to log out using an accessible button in the navigation bar. 
 *	While on any page, I should be able to click on a log-out button to securely log out of my account and be redirected appropriately so that I can keep my information secure and log out when necessary. 
 
-*	# Posts
+	# Posts
 *	## Create Post:
 *	As a logged in user, I want to be able to post info about a game. 
 *	When I am on the /new-post page: I can write and submit a new post so that I can share my thoughts and new ideas with other gamers. 

@@ -1,5 +1,4 @@
-
-	# Posts
+# Posts
 *	Users and guests should be able to view all the posts 
 *	Users should be able to create new posts
 *	Users should be able to update their posts
